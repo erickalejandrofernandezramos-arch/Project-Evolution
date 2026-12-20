@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+
+  <title>PROJECT EVOLUTION</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+  <header class="header">
+    <h1>PROJECT <span>EVOLUTION</span></h1>
+    <p>YOUR EVOLUTION STARTS HERE</p>
+  </header>
+
+  <main>
+
+    <section class="welcome">
+      <h2>Bienvenido</h2>
+      <p>Tu entrenamiento. Tu progreso. Tu evolución.</p>
+    </section>
+
+    <section class="dashboard">
+      <h2>Panel principal</h2>
+
+      <div class="menu">
+
+        <button onclick="showSection('workouts')">
+          <span>01</span>
+          Entrenamientos
+        </button>
+
+        <button onclick="showSection('exercises')">
+          <span>02</span>
+          Ejercicios
+        </button>
+
+        <button onclick="showSection('rest')">
+          <span>03</span>
+          Temporizador
+        </button>
+
+        <button onclick="showSection('progress')">
+          <span>04</span>
+          Mi progreso
+        </button>
+
+      </div>
+    </section>
+
+    <section id="content">
+      <h2>Selecciona una opción</h2>
+      <p>Tu evolución comienza con un paso.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>PROJECT EVOLUTION © 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
